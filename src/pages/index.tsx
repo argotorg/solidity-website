@@ -119,7 +119,7 @@ export default function Home({
                   >
                    We just released the Solidity Compiler v0.9.0.
                   </Link>{' '}
-                  This is the first breaking release since 0.8.0. It mostly removes features that earlier 0.8 releases deprecated, and it is the first of a series of smaller, more frequent breaking releases.
+                  This is the first breaking release since 0.8.0. It mostly removes features that earlier 0.8.x releases deprecated, and it is the first of a series of smaller, more frequent breaking releases.
                 </Text>
               </Box>
             </Flex>
