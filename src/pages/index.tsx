@@ -114,12 +114,12 @@ export default function Home({
               <Box>
                 <Text lineHeight="180%" fontSize="md" mb={4}>
                   <Link
-                    href="/blog/2026/11/19/solidity-0.8.39-release-announcement/"
+                    href="/blog/2026/12/08/solidity-0.9.0-release-announcement/"
                     fontWeight="bold"
                   >
-                   We just released the Solidity Compiler v0.8.39.
+                   We just released the Solidity Compiler v0.9.0.
                   </Link>{' '}
-                  This release fixes a medium-severity bug that could silently corrupt storage when copying recursive structs, and warns about code size based on the new limits of the Amsterdam EVM version. It is likely the last release of the 0.8 series before 0.9.0.
+                  This is the first breaking release since 0.8.0. It mostly removes features that earlier 0.8.x releases deprecated, and it is the first of a series of smaller, more frequent breaking releases.
                 </Text>
               </Box>
             </Flex>
