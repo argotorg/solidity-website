@@ -249,4 +249,4 @@ This does NOT include links to the docs, which are located at a different subdom
 
 - [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [Chakra UI Documentation](https://chakra-ui.com/docs/getting-started) - learn about Chakra UI features and API.
+- [Chakra UI Documentation](https://chakra-ui.com/docs/get-started/installation) - learn about Chakra UI features and API.
